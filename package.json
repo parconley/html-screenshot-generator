@@ -1,0 +1,21 @@
+{
+  "name": "html-screenshot-generator",
+  "version": "1.0.0",
+  "description": "Generate PNG images from HTML using Puppeteer",
+  "main": "scripts/generate-screenshots.js",
+  "scripts": {
+    "generate": "node scripts/generate-screenshots.js"
+  },
+  "keywords": [
+    "screenshot",
+    "html",
+    "puppeteer",
+    "image-generation",
+    "png"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.0.0"
+  }
+}
